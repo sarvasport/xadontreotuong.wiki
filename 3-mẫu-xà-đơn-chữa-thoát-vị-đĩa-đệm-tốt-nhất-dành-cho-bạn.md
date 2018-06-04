@@ -1,6 +1,6 @@
 **[Xà đơn](https://sarva.vn/xa-don-xa-kep) - Dụng cụ hỗ trợ điều trị thoát vị đĩa đệm, bệnh gai cột sống và thoái hóa khớp tốt nhất được các bác sĩ khuyên dùng.**
 
-Sau đây, chúng tôi xin giới thiệu 10 mẫu xà đơn chữa thoát vị đĩa đệm tốt nhất dành cho bạn với hi vọng bạn và người thân bị thoát vị, gai cột sống hay thoái hóa khớp nhanh chóng bình phục và sống khỏe mạnh hơn.
+Sau đây, chúng tôi xin giới thiệu 3 mẫu xà đơn chữa thoát vị đĩa đệm tốt nhất dành cho bạn với hi vọng bạn và người thân bị thoát vị, gai cột sống hay thoái hóa khớp nhanh chóng bình phục và sống khỏe mạnh hơn.
 
 Xem thêm tin hữu ích: **[Xà đơn gắn cửa loại nào tốt?](https://sportsgood.vn/xa-don-gan-cua-loai-nao-tot)**
 
