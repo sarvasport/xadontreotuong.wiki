@@ -25,7 +25,7 @@ Sản phẩm tiêu biểu cho mẫu xà đơn này là xà đơn gắn cửa 201
 
 ## Xà đơn xếp
 
-**Ưu điểm nổi bật: **
+**Ưu điểm nổi bật**
 
 Xà đơn xếp ưu điểm lớn nhất chính là khung thép cực khỏe. Không chỉ dùng tập điều trị thoát vị đĩa đệm, thoái hóa khớp mà nó còn được dùng nhiều trong tập thể hình hiệu quả.
 
